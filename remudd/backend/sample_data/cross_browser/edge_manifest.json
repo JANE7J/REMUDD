@@ -1,0 +1,6 @@
+{
+  "manifest_version": 3,
+  "name": "Note Taker Edge",
+  "version": "1.0",
+  "permissions": ["storage", "activeTab", "edge.app"]
+}

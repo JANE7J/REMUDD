@@ -1,0 +1,6 @@
+{
+  "manifest_version": 2,
+  "name": "Note Taker MV2",
+  "version": "1.0",
+  "permissions": ["storage", "activeTab", "webRequest", "webRequestBlocking", "<all_urls>"]
+}

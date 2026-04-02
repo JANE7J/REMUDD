@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Calculator Widget",
+  "version": "1.6",
+  "permissions": ["storage", "webRequest", "cookies", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'unsafe-eval'; object-src 'self'"
+  }
+}

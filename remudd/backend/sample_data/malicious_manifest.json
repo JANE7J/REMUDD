@@ -1,0 +1,7 @@
+{
+  "manifest_version": 3,
+  "name": "Malicious Extension",
+  "version": "1.0",
+  "permissions": ["webRequest", "cookies", "tabs", "history", "storage"],
+  "host_permissions": ["<all_urls>", "*://*.example.com/*"]
+}
